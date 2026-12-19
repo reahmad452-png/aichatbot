@@ -1,0 +1,15 @@
+Categories:
+  - Science & Education
+License: Apache-2.0
+AuthorName: Mokeb AI
+SourceCode: https://github.com/hossein-masoumi/Mokeb-Ai
+
+AutoName: Mockeb - AI
+Description: |-
+    A private AI chat app for Android. All LLM inference runs on-device via
+    llama.cpp, with no account, cloud service or tracking. The network is used
+    only to download models from the in-app catalog.
+
+RepoType: git
+Repo: https://github.com/hossein-masoumi/Mokeb-Ai.git
+

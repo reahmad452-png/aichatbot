@@ -1,0 +1,51 @@
+*.iml
+.gradle
+.idea
+.kotlin
+/local.properties
+/build
+/app/build
+/smollm/build
+/smollm/.cxx
+.DS_Store
+*.apk
+*.aab
+*.jks
+*.keystore
+app/src/main/assets/model/*.gguf
+.externalNativeBuild
+.cxx
+captures
+app/release/
+
+# Local debugging / inspection artifacts (not part of the project).
+# Keep screenshots, device dumps and test models under /.local/.
+/.local/
+/*.png
+/*.pdf
+/*.PDF
+/ui.xml
+/pdf-inspection/
+/phone-db*
+/_inspection_model.gguf
+/app/src/test/math-renderer-check.cjs
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Logs and crash dumps
+*.log
+
+# Shaders / native test artifacts
+*.spv
+*.d
+
+# Local tooling & analysis caches
+/graphify-out/
+/.impeccable/
+/.agents/teamwork/
+/core/*/build
+/feature/*/build
+
+tools/learning_embeddings/cache/
